@@ -1,6 +1,4 @@
-## Color
-
-### UI
+## UI
 
 What is UI? @todo add description
 
@@ -19,7 +17,7 @@ What is UI? @todo add description
     * Properties supported include: [`width`, `style`, `radius`, `color`], ex: `--wc-theme--ui--BorderStyle`, `--wc-theme--ui--BorderRadius`, `--wc-theme--ui--BorderColor`
     * Color subsets include: [`--lightest`, `--darkest`], ex: `--wc-theme--ui--BorderColor--lightest`
 
-### Surface
+## Surface
   * Color: `--wc-theme--color--surface--lightest`, used for setting background colors on larger surfaces.
     1. Text appearing on this ui-element color [`--text`, `--link`], ex: `--wc-theme--color--surface--lightest--text`.
       * Variants describe state for links [`--visited`, `--hover`, `--focus`], ex: `--wc-theme--color--surface--lightest--link--hover`.
@@ -35,12 +33,28 @@ What is UI? @todo add description
     * Properties supported include: [`width`, `style`, `radius`], ex: `--wc-theme--surface--BorderStyle`, `--wc-theme--surface--BorderRadius`
     * Color subsets include: [`--lightest`, `--darkest`], ex: `--wc-theme--surface--BorderColor--lightest`
 
+## Spacing
+  * Container: `--wc-theme--spacing--container`, used for setting spacing inside a container element.
+  * Padding: `--wc-theme--spacing--padding`, used for setting padding around a container element.
+  * Content: `--wc-theme--spacing--content`, used for setting spacing between content elements.
+
+## Typography
+  * Font size: `--wc-theme--FontSize`, used to set the default font-size property
+    * Variants for sizing purposes, specifically mapped to abstract names rather than tag elements for better reusability: [`--alpha`,`--beta`,`--gamma`,`--delta`,`--epsilon`,`--zeta`], ex: `--wc-theme--FontSize--alpha`
+  * Line height: `--wc-theme--LineHeight`, same variants available as font-size
+  * Font weight: `--wc-theme--FontWeight`, same variants available as font-size
+  * Font family: `--wc-theme--FontFamily`
 
 @TODO
 ```
-  --pfe-theme--container-spacer: 16px;
-  --pfe-theme--container-padding: 16px;
-  --pfe-theme--content-spacer: 30px;
+  --pfe-theme--font-family: "RedHatText", "Overpass", Overpass, Helvetica, Arial, sans-serif;
+  --pfe-theme--font-family--heading: "RedHatDisplay", "Overpass", Overpass, Helvetica, Arial, sans-serif;
+  --pfe-theme--font-family--code: "Overpass Mono", Consolas, Monaco, Andale Mono, monospace;
+  --pfe-theme--link--text-decoration: underline;
+  --pfe-theme--link--text-decoration--hover: underline;
+  --pfe-theme--color--text: #151515;
+  --pfe-theme--color--text--on-dark: #fff;
+  --pfe-theme--color--text--on-saturated: #eee;
   --pfe-theme--animation-timing: 0.2s ease-in 0s;
   --pfe-theme--box-shadow--sm: 0 0.0625rem 0.125rem 0 rgba(37, 37, 39, 0.1);
   --pfe-theme--box-shadow--md: 0 0.125rem 0.0625rem 0.0625rem rgba(37, 37, 39, 0.1), 0 0.25rem 0.6875rem 0.375rem rgba(37, 37, 39, 0.1);
@@ -50,39 +64,4 @@ What is UI? @todo add description
   --pfe-theme--zindex--navigation: 98;
   --pfe-theme--zindex--overlay: 97;
   --pfe-theme--zindex--content: 0;
-  --pfe-theme--font-size--xxl: 48px;
-  --pfe-theme--font-size--xl: 40px;
-  --pfe-theme--font-size--alpha: 36px;
-  --pfe-theme--font-size--beta: 28px;
-  --pfe-theme--font-size--gamma: 24px;
-  --pfe-theme--font-size--delta: 20px;
-  --pfe-theme--font-size--epsilon: 18px;
-  --pfe-theme--font-size--zeta: 16px;
-  --pfe-theme--font-size: 18px;
-  --pfe-theme--line-height--xxl: 1.2;
-  --pfe-theme--line-height--xl: 1.2;
-  --pfe-theme--line-height--alpha: 1.3;
-  --pfe-theme--line-height--beta: 1.3;
-  --pfe-theme--line-height--gamma: 1.3;
-  --pfe-theme--line-height--delta: 1.5;
-  --pfe-theme--line-height--epsilon: 1.5;
-  --pfe-theme--line-height--zeta: 1.5;
-  --pfe-theme--line-height: 1.5;
-  --pfe-theme--font-weight--xxl: 300;
-  --pfe-theme--font-weight--xl: 300;
-  --pfe-theme--font-weight--alpha: 400;
-  --pfe-theme--font-weight--beta: 400;
-  --pfe-theme--font-weight--gamma: 400;
-  --pfe-theme--font-weight--delta: 400;
-  --pfe-theme--font-weight--epsilon: 400;
-  --pfe-theme--font-weight--zeta: 400;
-  --pfe-theme--font-weight: 400;
-  --pfe-theme--font-family: "RedHatText", "Overpass", Overpass, Helvetica, Arial, sans-serif;
-  --pfe-theme--font-family--heading: "RedHatDisplay", "Overpass", Overpass, Helvetica, Arial, sans-serif;
-  --pfe-theme--font-family--code: "Overpass Mono", Consolas, Monaco, Andale Mono, monospace;
-  --pfe-theme--link--text-decoration: underline;
-  --pfe-theme--link--text-decoration--hover: underline;
-  --pfe-theme--color--text: #151515;
-  --pfe-theme--color--text--on-dark: #fff;
-  --pfe-theme--color--text--on-saturated: #eee;
 ```
