@@ -2,12 +2,13 @@
 
 What is UI? @todo add description
 
-  * Link: `--wc-theme--color--ui-link`, used for setting the color for links inside UI.
-    1. Variants describe context [`--on-dark`, `--on-saturated`], ex: `--wc-theme--color--ui-link--on-dark`
-    2. Variants describe state [`--visited`, `--hover`, `--focus`], ex: `--wc-theme--color--ui-link--on-dark--visited`
-  * Color: `--wc-theme--color--ui-base`, used for setting color on a ui-element. This could be a color for a button, a toggle, a progress bar or indicator, etc.
-    1. Text appearing on this ui-element color [`--text`], ex: `--wc-theme--color--ui-base--text`
-    2. Variants describe state [`--hover`, `--focus`], ex: `--wc-theme--color--ui-base--text--hover`
+  * Link: `--wc-theme--color--ui--link`, used for setting the color for links being used as UI (separate from `surface--link` which is a link informed by the context of the surface settings).
+    1. **Properties** specifically supported such as text-decoration: [`--TextDecoration`], used in conjunction with context and state, ex: `--wc-theme--color--ui--link--TextDecoration`
+    2. Variants describe **context** [`--on-dark`, `--on-saturated`], ex: `--wc-theme--color--ui--link--on-dark`
+    3. Variants describe **state** [`--visited`, `--hover`, `--focus`], ex: `--wc-theme--color--ui--link--on-dark--visited`
+  * Color: `--wc-theme--color--ui--base`, used for setting color on a ui-element. This could be a color for a button, a toggle, a progress bar or indicator, etc.
+    1. Text appearing on this ui-element color [`--text`], ex: `--wc-theme--color--ui--base--text`
+    2. Variants describe **state** [`--hover`, `--focus`], ex: `--wc-theme--color--ui--base--text--hover`
   * Color variants possible:
     * Base
     * Complement
@@ -44,24 +45,18 @@ What is UI? @todo add description
   * Line height: `--wc-theme--LineHeight`, same variants available as font-size
   * Font weight: `--wc-theme--FontWeight`, same variants available as font-size
   * Font family: `--wc-theme--FontFamily`
+    * Variants for different usage: [`--heading`,`--code`], ex: `--wc-theme--FontFamily--heading`
 
-@TODO
-```
-  --pfe-theme--font-family: "RedHatText", "Overpass", Overpass, Helvetica, Arial, sans-serif;
-  --pfe-theme--font-family--heading: "RedHatDisplay", "Overpass", Overpass, Helvetica, Arial, sans-serif;
-  --pfe-theme--font-family--code: "Overpass Mono", Consolas, Monaco, Andale Mono, monospace;
-  --pfe-theme--link--text-decoration: underline;
-  --pfe-theme--link--text-decoration--hover: underline;
-  --pfe-theme--color--text: #151515;
-  --pfe-theme--color--text--on-dark: #fff;
-  --pfe-theme--color--text--on-saturated: #eee;
-  --pfe-theme--animation-timing: 0.2s ease-in 0s;
-  --pfe-theme--box-shadow--sm: 0 0.0625rem 0.125rem 0 rgba(37, 37, 39, 0.1);
-  --pfe-theme--box-shadow--md: 0 0.125rem 0.0625rem 0.0625rem rgba(37, 37, 39, 0.1), 0 0.25rem 0.6875rem 0.375rem rgba(37, 37, 39, 0.1);
-  --pfe-theme--box-shadow--lg: 0 0.1875rem 0.4375rem 0.1875rem rgba(37, 37, 39, 0.1), 0 0.6875rem 1.5rem 1rem rgba(37, 37, 39, 0.1);
-  --pfe-theme--box-shadow--inset: inset 0 0 0.625rem 0 rgba(37, 37, 39, 0.1);
-  --pfe-theme--zindex--modal: 1001;
-  --pfe-theme--zindex--navigation: 98;
-  --pfe-theme--zindex--overlay: 97;
-  --pfe-theme--zindex--content: 0;
-```
+## Depth or interaction
+  * Animation: `--wc-theme--animation-timing`, used to set time and style of default animation
+    * Variants for describing experience, such as [`--fast`, `--slow`], ex: `--wc-theme--animation-timing--fast`
+  * Shadow: `--wc-theme--shadow`, used to set shadowing standards, often accepts the values supported by the box-shadow properties.
+    * Variants for sizing, minimal variation supported [`--sm`, `--lg`], ex: `--wc-theme--shadow--sm`
+    * Variant for inset shadowing, ex: `--wc-theme--shadow--inset`
+
+## Z-index
+  * Properties for defining the depth of elements on the page, naming is generic, not specific to a certain component.  Accepts a number from 0-100+ (but we recommend staying under 100 if you can).
+    * `interrupts`
+    * `navigation`
+    * `overlay`
+    * `content`
