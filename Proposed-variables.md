@@ -54,9 +54,9 @@ What is UI? @todo add description
     * Variants for sizing, minimal variation supported [`--sm`, `--lg`], ex: `--wc-theme--shadow--sm`
     * Variant for inset shadowing, ex: `--wc-theme--shadow--inset`
 
-## Z-index
+## Layering, depth, or z-index
   * Properties for defining the depth of elements on the page, naming is generic, not specific to a certain component.  Accepts a number from 0-100+ (but we recommend staying under 100 if you can).
-    * `interrupts`
-    * `navigation`
-    * `overlay`
-    * `content`
+    * `interrupts`, ex: `--wc-theme--layer--interrupts`
+    * `navigation`, ex: `--wc-theme--layer--navigation`
+    * `overlay`, ex: `--wc-theme--layer--overlay`
+    * `content`, ex: `--wc-theme--layer--content`
