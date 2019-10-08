@@ -15,6 +15,10 @@ What is UI? @todo add description
     * Complement
     * Accent
     * Disabled
+  * Border: `--wc-theme--ui--BorderWidth`, used for setting the default width for borders on ui-elements.
+    * Properties supported include: [`width`, `style`, `radius`, `color`], ex: `--wc-theme--ui--BorderStyle`, `--wc-theme--ui--BorderRadius`, `--wc-theme--ui--BorderColor`
+    * Color subsets include: [`--lightest`, `--darkest`], ex: `--wc-theme--ui--BorderColor--lightest`
+
 ### Surface
   * Color: `--wc-theme--color--surface--lightest`, used for setting background colors on larger surfaces.
     1. Text appearing on this ui-element color [`--text`, `--link`], ex: `--wc-theme--color--surface--lightest--text`.
@@ -27,24 +31,13 @@ What is UI? @todo add description
     * Darkest
     * Complement
     * Accent
+  * Border: `--wc-theme--surface--BorderWidth`, used for setting the default width for borders on ui-elements.
+    * Properties supported include: [`width`, `style`, `radius`], ex: `--wc-theme--surface--BorderStyle`, `--wc-theme--surface--BorderRadius`
+    * Color subsets include: [`--lightest`, `--darkest`], ex: `--wc-theme--surface--BorderColor--lightest`
 
 
 @TODO
 ```
-  --pfe-theme--ui--border-width: 1px;
-  --pfe-theme--ui--border-style: solid;
-  --pfe-theme--ui--border-radius: 3px;
-  --pfe-theme--surface--border-width: 1px;
-  --pfe-theme--surface--border-style: solid;
-  --pfe-theme--surface--border-radius: 3px;
-  --pfe-theme--surface--border: #d2d2d2;
-  --pfe-theme--surface--border-lightest: #ededed;
-  --pfe-theme--surface--border-darkest: #333333;
-  --pfe-theme--logo--favicon: url(https://static.redhat.com/libs/redhat/brand-assets/2/corp/favicon.png);
-  --pfe-theme--logo--svg: url(https://static.redhat.com/libs/redhat/brand-assets/2/corp/logo.svg);
-  --pfe-theme--logo--svg--on-dark: url(https://static.redhat.com/libs/redhat/brand-assets/2/corp/logo--on-dark.svg);
-  --pfe-theme--logo--png: url(https://static.redhat.com/libs/redhat/brand-assets/2/corp/logo.png);
-  --pfe-theme--logo--png--on-dark: url(https://static.redhat.com/libs/redhat/brand-assets/2/corp/logo--on-dark.png);
   --pfe-theme--container-spacer: 16px;
   --pfe-theme--container-padding: 16px;
   --pfe-theme--content-spacer: 30px;
