@@ -1,1 +1,1 @@
-Welcome to the wc-theming-standards wiki!
+Welcome to the community site for theming web components! We are working to create a unifying language for theming that allows us to build a set of Custom Properties (aka CSS Variables) that can then format a web component pulled in from any library that prescribes to this standard.
