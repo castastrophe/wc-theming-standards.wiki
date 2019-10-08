@@ -30,6 +30,7 @@ What is UI? @todo add description
 
 
 @TODO
+```
   --pfe-theme--ui--border-width: 1px;
   --pfe-theme--ui--border-style: solid;
   --pfe-theme--ui--border-radius: 3px;
@@ -91,5 +92,4 @@ What is UI? @todo add description
   --pfe-theme--color--text: #151515;
   --pfe-theme--color--text--on-dark: #fff;
   --pfe-theme--color--text--on-saturated: #eee;
-}
 ```
