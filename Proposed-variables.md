@@ -43,7 +43,9 @@ What is UI? @todo add description
   * Font size: `--wc-theme--FontSize`, used to set the default font-size property
     * Variants for sizing purposes, specifically mapped to abstract names rather than tag elements for better reusability: [`--alpha`,`--beta`,`--gamma`,`--delta`,`--epsilon`,`--zeta`], ex: `--wc-theme--FontSize--alpha`
   * Line height: `--wc-theme--LineHeight`, same variants available as font-size
+    * Note that the vanilla variable, `--wc-theme--LineHeight`, would be connected with general page content such as p tags, while the sizing variants, `--wc-theme--LineHeight--alpha`, would be most useful for headings.
   * Font weight: `--wc-theme--FontWeight`, same variants available as font-size
+    * Note that the vanilla variable, `--wc-theme--FontWeight`, would be connected with general page content such as p tags, while the sizing variants, `--wc-theme--FontWeight--alpha`, would be most useful for headings.
   * Font family: `--wc-theme--FontFamily`
     * Variants for different usage: [`--heading`,`--code`], ex: `--wc-theme--FontFamily--heading`
 
