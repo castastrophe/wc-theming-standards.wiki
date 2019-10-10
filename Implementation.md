@@ -11,8 +11,8 @@ Recommend attaching theme variables to `:root` loaded via a single css file.  Fo
 }
 ```
 
-## Listening in web components
-Inside your web component it's important not to redefine the value of theme variables.  Because they cascade, this would interrupt the inherit meaning and customization provided by those definitions.
+## Listening in web components / custom elements
+Inside your web component it's important not to redefine the value of theme variables.  Because they cascade, this would interrupt the inherit meaning and customization provided by those definitions. Replace `local` with the name of the custom element implementing the styles.
 
 ```css
 :host {
