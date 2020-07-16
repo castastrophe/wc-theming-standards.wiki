@@ -16,8 +16,7 @@ Inside your web component it's important not to redefine the value of theme vari
 
 ```css
 :host {
-   --local--var1: var(--theme--var1, fallback);
-   foo: var(--local--var1);
+   foo: var(--local--var1, var(--theme--var1, fallback));
 }
 ```
 
