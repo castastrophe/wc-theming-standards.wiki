@@ -1,5 +1,4 @@
 ```css
-:root {
   --theme--color--ui--link--Color
   --theme--color--ui--link--Color--hover
   --theme--color--ui--link--Color--focus
