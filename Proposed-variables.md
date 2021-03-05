@@ -41,11 +41,12 @@ What is UI? @todo add description
 
 ## Typography
   * Font size: `--theme--FontSize`, used to set the default font-size property
-    * Variants for sizing purposes, specifically mapped to abstract names rather than tag elements for better reusability: [`--alpha`,`--beta`,`--gamma`,`--delta`,`--epsilon`,`--zeta`], ex: `--theme--FontSize--alpha`
+    * Variants for sizing purposes mapped to contextual names for reusability: [`--hero`, `--subhero`, `--title`, `--headline`, `--subheadline`, `--section`, `--subsection`, `--body`, `--detail`]
+    * T-shirt sizing variants allowed on each context as well (modifiers): [`--xs`, `--sm`, `--md`, `--lg`, `--xl`]; recommend keeping this subset small (don't dive into xxs or xxl).  If a particular context is altering sizing dramatically across the board, consider a contextual theme that updates the values of the base theme to meet this need.
   * Line height: `--theme--LineHeight`, same variants available as font-size
-    * Note that the vanilla variable, `--theme--LineHeight`, would be connected with general page content such as p tags, while the sizing variants, `--theme--LineHeight--alpha`, would be most useful for headings.
+    * Note that the vanilla variable, `--theme--LineHeight`, would be connected with general page content such as p tags, while the sizing variants, `--theme--LineHeight--hero`, would be most useful for headings.
   * Font weight: `--theme--FontWeight`, same variants available as font-size
-    * Note that the vanilla variable, `--theme--FontWeight`, would be connected with general page content such as p tags, while the sizing variants, `--theme--FontWeight--alpha`, would be most useful for headings.
+    * Note that the vanilla variable, `--theme--FontWeight`, would be connected with general page content such as p tags, while the sizing variants, `--theme--FontWeight--title`, would be most useful for headings.
   * Font family: `--theme--FontFamily`
     * Variants for different usage: [`--heading`,`--code`], ex: `--theme--FontFamily--heading`
 
