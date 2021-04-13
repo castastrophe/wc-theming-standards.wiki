@@ -61,7 +61,6 @@
   --theme--ui--BorderColor--darkest
 ```
 
-# TODO
 
 ## Surface
   * Color: `--theme--color--surface--lightest`, used for setting background colors on larger surfaces.
