@@ -86,11 +86,11 @@
 
 ## Typography
   * Font size: `--theme--FontSize`, used to set the default font-size property
-    * Variants for sizing purposes, specifically mapped to abstract names rather than tag elements for better reusability: [`--alpha`,`--beta`,`--gamma`,`--delta`,`--epsilon`,`--zeta`], ex: `--theme--FontSize--alpha`
+    * Variants for sizing purposes, specifically mapped to abstract names rather than tag elements for better reusability: [`--xs`,`--sm`,`--md`,`--lg`,`--xl`,`--2xl`], ex: `--theme--FontSize--md`
   * Line height: `--theme--LineHeight`, same variants available as font-size
-    * Note that the vanilla variable, `--theme--LineHeight`, would be connected with general page content such as p tags, while the sizing variants, `--theme--LineHeight--alpha`, would be most useful for headings.
+    * Note that the vanilla variable, `--theme--LineHeight`, would be connected with general page content such as p tags, while the sizing variants, `--theme--LineHeight--md`, would be most useful for headings.
   * Font weight: `--theme--FontWeight`, same variants available as font-size
-    * Note that the vanilla variable, `--theme--FontWeight`, would be connected with general page content such as p tags, while the sizing variants, `--theme--FontWeight--alpha`, would be most useful for headings.
+    * Note that the vanilla variable, `--theme--FontWeight`, would be connected with general page content such as p tags, while the sizing variants, `--theme--FontWeight--md`, would be most useful for headings.
   * Font family: `--theme--FontFamily`
     * Variants for different usage: [`--heading`,`--code`], ex: `--theme--FontFamily--heading`
 
