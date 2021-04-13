@@ -24,6 +24,6 @@ Theme layers are powerful because they are opt-in.  They allow you to hook into 
 
 1. All theme variables should be prefixed with `--theme`.
 2. Variables should be named as abstractly as possible, describing how the color or concept is used but avoiding describing a one-off use-case.  Example of an abstract name: `--theme--spacing--internal` versus a use-case name such as `--theme--card-spacing`.
-    * Avoid using modifiers such as `sm`, `md`, `lg` which have a limited scope, propose instead using abstract levels such as `alpha`, `beta`, `gamma`, etc.
+    * Avoid using modifiers with limited scope, opting instead for abstract naming
     * If describing size specifically and intentionally limiting that scope, `sm`, `md`, and `lg` would be appropriate.
 3. If the variable is for use with a specific property, use CamelCase to indicate that mapping.  For example, if you want to store font-family as a theme value, that variable would be named `--theme--general--FontFamily`.  What if you want a separate font just for headings? `--theme--heading--FontFamily`.
