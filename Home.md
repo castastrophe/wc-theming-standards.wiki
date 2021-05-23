@@ -11,7 +11,7 @@ Before jumping in, what do you need to know to contribute?
 
 ### Design theory
 
-* [Design systems](https://www.adobe.com/products/xd/design-systems/design-systems-language-scalable-design.html)
+* [Design systems](https://www.adobe.com/sa_en/products/xd/design-systems/design-systems-language-scalable-design.html)
 * [BEM naming conventions](http://getbem.com/naming/)
 
 ## What is a theme?
